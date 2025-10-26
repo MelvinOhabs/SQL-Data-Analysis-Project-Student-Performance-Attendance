@@ -62,9 +62,13 @@ Some classes showed high absenteeism but stable scores, suggesting subject diffi
 Male and female students showed similar mean performance, but attendance habits varied slightly across subjects.
 
 🧰 Tools & Environment
+
 Category	Tool
-Database	MySQL 
+
+Database	MySQL
+
 Interface	MySQL Workbench 
+
 Skills Highlighted	Database design, Query writing, Data analysis
 
 🧠 Lessons Learned
